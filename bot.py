@@ -27,7 +27,7 @@ APK_URL = "https://drive.google.com/file/d/1SHi6ckfkMSlqD0IUq_Yt4i71BAqyiXZm/vie
 CHANNEL_URL = "https://t.me/poliwhis"
 CHANNEL_ID = "@poliwhis"
 ADMIN_CHAT_ID = 1710023187
-DOWNLOAD_PAGE_URL = "https://poliwhiz.com/get-apk"
+DOWNLOAD_PAGE_URL = "https://poliwhiz.com/get-apk-telegram"
 
 logging.basicConfig(level=logging.INFO)
 logging.getLogger("httpx").setLevel(logging.WARNING)
